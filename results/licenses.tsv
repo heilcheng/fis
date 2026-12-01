@@ -1,0 +1,33 @@
+package	version	declared_license
+bitflags	2.13.2	MIT OR Apache-2.0
+block2	0.6.2	MIT
+browser-lab	0.1.0	
+cc	1.12.0	MIT OR Apache-2.0
+dispatch2	0.3.1	Zlib OR Apache-2.0 OR MIT
+fallible-iterator	0.3.0	MIT/Apache-2.0
+fallible-streaming-iterator	0.1.9	MIT/Apache-2.0
+find-msvc-tools	0.1.16	MIT OR Apache-2.0
+foldhash	0.2.0	Zlib
+hashbrown	0.17.2	MIT OR Apache-2.0
+hashlink	0.12.2	MIT OR Apache-2.0
+libc	0.2.191	MIT OR Apache-2.0
+libsqlite3-sys	0.40.0	MIT
+objc2	0.6.5	MIT
+objc2-app-kit	0.3.2	Zlib OR Apache-2.0 OR MIT
+objc2-core-foundation	0.3.2	Zlib OR Apache-2.0 OR MIT
+objc2-encode	4.1.0	MIT
+objc2-foundation	0.3.2	MIT
+objc2-web-kit	0.3.2	Zlib OR Apache-2.0 OR MIT
+pkg-config	0.3.34	MIT OR Apache-2.0
+proc-macro2	1.0.107	MIT OR Apache-2.0
+quote	1.0.47	MIT OR Apache-2.0
+rsqlite-vfs	0.2.0	MIT
+rusqlite	0.43.0	MIT
+shlex	2.0.1	MIT OR Apache-2.0
+smallvec	1.16.6	MIT OR Apache-2.0
+sqlite-wasm-rs	0.6.3	MIT
+syn	3.0.10	MIT OR Apache-2.0
+thiserror	2.0.21	MIT OR Apache-2.0
+thiserror-impl	2.0.21	MIT OR Apache-2.0
+unicode-ident	1.0.27	(MIT OR Apache-2.0) AND Unicode-3.0
+vcpkg	0.2.15	MIT/Apache-2.0

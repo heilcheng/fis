@@ -1,0 +1,219 @@
+[
+  {
+    "package": {
+      "name": "bitflags",
+      "ecosystem": "crates.io"
+    },
+    "version": "2.13.2"
+  },
+  {
+    "package": {
+      "name": "block2",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.6.2"
+  },
+  {
+    "package": {
+      "name": "cc",
+      "ecosystem": "crates.io"
+    },
+    "version": "1.12.0"
+  },
+  {
+    "package": {
+      "name": "dispatch2",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.1"
+  },
+  {
+    "package": {
+      "name": "fallible-iterator",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.0"
+  },
+  {
+    "package": {
+      "name": "fallible-streaming-iterator",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.1.9"
+  },
+  {
+    "package": {
+      "name": "find-msvc-tools",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.1.16"
+  },
+  {
+    "package": {
+      "name": "foldhash",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.2.0"
+  },
+  {
+    "package": {
+      "name": "hashbrown",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.17.2"
+  },
+  {
+    "package": {
+      "name": "hashlink",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.12.2"
+  },
+  {
+    "package": {
+      "name": "libc",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.2.191"
+  },
+  {
+    "package": {
+      "name": "libsqlite3-sys",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.40.0"
+  },
+  {
+    "package": {
+      "name": "objc2",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.6.5"
+  },
+  {
+    "package": {
+      "name": "objc2-app-kit",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.2"
+  },
+  {
+    "package": {
+      "name": "objc2-core-foundation",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.2"
+  },
+  {
+    "package": {
+      "name": "objc2-encode",
+      "ecosystem": "crates.io"
+    },
+    "version": "4.1.0"
+  },
+  {
+    "package": {
+      "name": "objc2-foundation",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.2"
+  },
+  {
+    "package": {
+      "name": "objc2-web-kit",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.2"
+  },
+  {
+    "package": {
+      "name": "pkg-config",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.3.34"
+  },
+  {
+    "package": {
+      "name": "proc-macro2",
+      "ecosystem": "crates.io"
+    },
+    "version": "1.0.107"
+  },
+  {
+    "package": {
+      "name": "quote",
+      "ecosystem": "crates.io"
+    },
+    "version": "1.0.47"
+  },
+  {
+    "package": {
+      "name": "rsqlite-vfs",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.2.0"
+  },
+  {
+    "package": {
+      "name": "rusqlite",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.43.0"
+  },
+  {
+    "package": {
+      "name": "shlex",
+      "ecosystem": "crates.io"
+    },
+    "version": "2.0.1"
+  },
+  {
+    "package": {
+      "name": "smallvec",
+      "ecosystem": "crates.io"
+    },
+    "version": "1.16.6"
+  },
+  {
+    "package": {
+      "name": "sqlite-wasm-rs",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.6.3"
+  },
+  {
+    "package": {
+      "name": "syn",
+      "ecosystem": "crates.io"
+    },
+    "version": "3.0.10"
+  },
+  {
+    "package": {
+      "name": "thiserror",
+      "ecosystem": "crates.io"
+    },
+    "version": "2.0.21"
+  },
+  {
+    "package": {
+      "name": "thiserror-impl",
+      "ecosystem": "crates.io"
+    },
+    "version": "2.0.21"
+  },
+  {
+    "package": {
+      "name": "unicode-ident",
+      "ecosystem": "crates.io"
+    },
+    "version": "1.0.27"
+  },
+  {
+    "package": {
+      "name": "vcpkg",
+      "ecosystem": "crates.io"
+    },
+    "version": "0.2.15"
+  }
+]

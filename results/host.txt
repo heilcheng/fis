@@ -1,0 +1,18 @@
+ProductName:		macOS
+ProductVersion:		26.4
+BuildVersion:		25E5233c
+arm64
+Apple M1 Max
+68719476736
+26.5
+Safari 26.4
+Google Chrome 158.0.8127.88
+Brave Browser 148.1.90.124
+Microsoft Edge 148.0.3967.96
+Orion missing from /Applications
+target/Browser Lab.app/Contents/MacOS/browser-lab: Mach-O 64-bit executable arm64
+target/Browser Lab.app: valid on disk
+target/Browser Lab.app: satisfies its Designated Requirement
+Executable=~/Coding-Projects/browser-lab/target/Browser Lab.app/Contents/MacOS/browser-lab
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>com.apple.security.app-sandbox</key><true/><key>com.apple.security.network.client</key><true/></dict></plist>

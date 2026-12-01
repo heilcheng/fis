@@ -1,0 +1,9 @@
+{
+  "manifest_version": 2,
+  "name": "fis Click Probe",
+  "version": "1.0",
+  "description": "Host test: a background page that opens a tab when its toolbar button is pressed.",
+  "permissions": ["tabs"],
+  "browser_action": { "default_title": "fis Click Probe" },
+  "background": { "page": "background.html" }
+}

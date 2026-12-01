@@ -1,0 +1,7 @@
+/target/
+/experiments/*/target/
+__pycache__/
+/dist/
+.DS_Store
+.claude/
+.gstack/

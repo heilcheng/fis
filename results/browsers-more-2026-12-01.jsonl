@@ -1,0 +1,101 @@
+{"event": "start Firefox", "version": "161.0", "load": [11.88916015625, 16.4501953125, 16.29443359375], "t": "16:10:36"}
+{"browser": "Firefox", "version": "161.0", "metric": "memory", "run": 1, "value": 1574.0, "unit": "MB", "processes": 20, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:11:40"}
+{"browser": "Firefox", "version": "161.0", "metric": "idle_cpu", "run": 1, "value": 35.41, "unit": "percent of one core", "note": "", "t": "16:12:12"}
+{"browser": "Firefox", "version": "161.0", "metric": "memory", "run": 2, "value": 1531.0, "unit": "MB", "processes": 21, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:13:19"}
+{"browser": "Firefox", "version": "161.0", "metric": "idle_cpu", "run": 2, "value": 57.53, "unit": "percent of one core", "note": "", "t": "16:13:52"}
+{"browser": "Firefox", "version": "161.0", "metric": "memory", "run": 3, "value": 964.0, "unit": "MB", "processes": 17, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:14:58"}
+{"browser": "Firefox", "version": "161.0", "metric": "idle_cpu", "run": 3, "value": 12.84, "unit": "percent of one core", "note": "", "t": "16:15:30"}
+{"browser": "Firefox", "version": "161.0", "metric": "launch_time", "run": 1, "value": 1256.6, "unit": "ms", "note": "", "t": "16:15:35"}
+{"browser": "Firefox", "version": "161.0", "metric": "launch_time", "run": 2, "value": 1200.3, "unit": "ms", "note": "", "t": "16:15:39"}
+{"browser": "Firefox", "version": "161.0", "metric": "launch_time", "run": 3, "value": 1248.1, "unit": "ms", "note": "", "t": "16:15:43"}
+{"browser": "Firefox", "version": "161.0", "metric": "app_size_on_disk", "run": 1, "value": 527.9, "unit": "MB", "t": "16:15:46"}
+{"event": "done Firefox", "load": [16.67236328125, 15.12744140625, 15.5322265625], "t": "16:15:46"}
+{"event": "start LibreWolf", "version": "161.0", "load": [16.67236328125, 15.12744140625, 15.5322265625], "t": "16:15:46"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "memory", "run": 1, "value": 1269.0, "unit": "MB", "processes": 18, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:16:50"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "idle_cpu", "run": 1, "value": 50.14, "unit": "percent of one core", "note": "", "t": "16:17:22"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "memory", "run": 2, "value": 1029.0, "unit": "MB", "processes": 19, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:18:28"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "idle_cpu", "run": 2, "value": 68.63, "unit": "percent of one core", "note": "", "t": "16:19:01"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "memory", "run": 3, "value": 1583.0, "unit": "MB", "processes": 20, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:20:08"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "idle_cpu", "run": 3, "value": 20.05, "unit": "percent of one core", "note": "", "t": "16:20:41"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "launch_time", "run": 1, "value": 1482.3, "unit": "ms", "note": "", "t": "16:20:46"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "launch_time", "run": 2, "value": 1319.5, "unit": "ms", "note": "", "t": "16:20:50"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "launch_time", "run": 3, "value": 1366.5, "unit": "ms", "note": "", "t": "16:20:55"}
+{"browser": "LibreWolf", "version": "161.0", "metric": "app_size_on_disk", "run": 1, "value": 449.5, "unit": "MB", "t": "16:20:58"}
+{"event": "done LibreWolf", "load": [24.15283203125, 19.857421875, 17.3046875], "t": "16:20:58"}
+{"event": "start Mullvad Browser", "version": "16.0.3", "load": [24.15283203125, 19.857421875, 17.3046875], "t": "16:20:58"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "memory", "run": 1, "value": 2935.0, "unit": "MB", "processes": 23, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:22:01"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 1, "value": 14.87, "unit": "percent of one core", "note": "", "t": "16:22:34"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "memory", "run": 2, "value": 2145.0, "unit": "MB", "processes": 20, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:23:41"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 2, "value": 71.36, "unit": "percent of one core", "note": "", "t": "16:24:14"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "memory", "run": 3, "value": 2476.0, "unit": "MB", "processes": 23, "footprint_failed": 0, "launcher_pid_alive": true, "note": "", "t": "16:25:20"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 3, "value": 9.37, "unit": "percent of one core", "note": "", "t": "16:25:53"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "launch_time", "run": 1, "value": 1726.3, "unit": "ms", "note": "", "t": "16:25:58"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "launch_time", "run": 2, "value": 1674.2, "unit": "ms", "note": "", "t": "16:26:03"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "launch_time", "run": 3, "value": 1701.0, "unit": "ms", "note": "", "t": "16:26:07"}
+{"browser": "Mullvad Browser", "version": "16.0.3", "metric": "app_size_on_disk", "run": 1, "value": 427.8, "unit": "MB", "t": "16:26:11"}
+{"event": "done Mullvad Browser", "load": [14.84619140625, 19.00634765625, 17.7978515625], "t": "16:26:11"}
+{"event": "start Opera", "version": "141.0", "load": [14.2177734375, 18.806640625, 17.734375], "t": "16:26:11"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 1, "value": 3284.0, "unit": "MB", "processes": 62, "renderers": 56, "footprint_failed": 0, "t": "16:27:18"}
+{"browser": "Opera", "version": "141.0", "metric": "idle_cpu", "run": 1, "value": 34.33, "unit": "percent of one core", "t": "16:27:49"}
+{"event": "start Opera", "version": "141.0", "load": [12.7998046875, 16.82470703125, 17.099609375], "t": "16:28:19"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 2, "value": null, "unit": "MB", "note": "launched process exited", "t": "16:29:03"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 1, "value": 3280.0, "unit": "MB", "processes": 66, "renderers": 60, "footprint_failed": 0, "t": "16:29:31"}
+{"browser": "Opera", "version": "141.0", "metric": "idle_cpu", "run": 1, "value": 26.57, "unit": "percent of one core", "t": "16:30:01"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 3, "value": 3015.0, "unit": "MB", "processes": 58, "renderers": 51, "footprint_failed": 1, "t": "16:30:13"}
+{"browser": "Opera", "version": "141.0", "metric": "idle_cpu", "run": 3, "value": 40.66, "unit": "percent of one core", "t": "16:30:44"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 1, "value": 1204.5, "unit": "ms", "note": "", "t": "16:30:59"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 2, "value": 1187.6, "unit": "ms", "note": "", "t": "16:31:04"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 3, "value": 1085.2, "unit": "ms", "note": "", "t": "16:31:08"}
+{"browser": "Opera", "version": "141.0", "metric": "app_size_on_disk", "run": 1, "value": 327.6, "unit": "MB", "t": "16:31:12"}
+{"event": "done Opera", "load": [23.9697265625, 21.09423828125, 18.8251953125], "t": "16:31:12"}
+{"event": "start Vivaldi", "version": "8.3.4191.47", "load": [23.9697265625, 21.09423828125, 18.8251953125], "t": "16:31:12"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 2, "value": 3242.0, "unit": "MB", "processes": 63, "renderers": 57, "footprint_failed": 0, "t": "16:31:26"}
+{"browser": "Opera", "version": "141.0", "metric": "idle_cpu", "run": 2, "value": 23.59, "unit": "percent of one core", "t": "16:31:57"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 1, "value": 3452.0, "unit": "MB", "processes": 58, "renderers": 50, "footprint_failed": 1, "t": "16:32:21"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 1, "value": 21.25, "unit": "percent of one core", "t": "16:32:52"}
+{"browser": "Opera", "version": "141.0", "metric": "memory", "run": 3, "value": 3171.0, "unit": "MB", "processes": 62, "renderers": 56, "footprint_failed": 0, "t": "16:33:19"}
+{"browser": "Opera", "version": "141.0", "metric": "idle_cpu", "run": 3, "value": 24.2, "unit": "percent of one core", "t": "16:33:49"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 2, "value": 2112.0, "unit": "MB", "processes": 28, "renderers": 21, "footprint_failed": 0, "t": "16:33:59"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 1, "value": 1131.0, "unit": "ms", "note": "", "t": "16:34:04"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 2, "value": 1007.6, "unit": "ms", "note": "", "t": "16:34:11"}
+{"browser": "Opera", "version": "141.0", "metric": "launch_time", "run": 3, "value": 1010.6, "unit": "ms", "note": "", "t": "16:34:15"}
+{"browser": "Opera", "version": "141.0", "metric": "app_size_on_disk", "run": 1, "value": 327.6, "unit": "MB", "t": "16:34:18"}
+{"event": "done Opera", "load": [20.87744140625, 24.24462890625, 20.91650390625], "t": "16:34:18"}
+{"event": "start Vivaldi", "version": "8.3.4191.47", "load": [20.87744140625, 24.24462890625, 20.91650390625], "t": "16:34:19"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 2, "value": 19.93, "unit": "percent of one core", "t": "16:34:29"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 1, "value": 1682.0, "unit": "MB", "processes": 21, "renderers": 14, "footprint_failed": 0, "t": "16:35:21"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 3, "value": 1708.0, "unit": "MB", "processes": 21, "renderers": 14, "footprint_failed": 0, "t": "16:35:35"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 1, "value": 10.64, "unit": "percent of one core", "t": "16:35:51"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 3, "value": 8.94, "unit": "percent of one core", "t": "16:36:05"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "app_size_on_disk", "run": 1, "value": 713.8, "unit": "MB", "t": "16:36:21"}
+{"event": "done Vivaldi", "load": [13.06884765625, 20.18115234375, 19.7578125], "t": "16:36:21"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 2, "value": 1755.0, "unit": "MB", "processes": 21, "renderers": 14, "footprint_failed": 0, "t": "16:36:57"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 2, "value": 10.61, "unit": "percent of one core", "t": "16:37:27"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "memory", "run": 3, "value": 1747.0, "unit": "MB", "processes": 21, "renderers": 14, "footprint_failed": 0, "t": "16:38:33"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "idle_cpu", "run": 3, "value": 13.6, "unit": "percent of one core", "t": "16:39:03"}
+{"browser": "Vivaldi", "version": "8.3.4191.47", "metric": "app_size_on_disk", "run": 1, "value": 713.8, "unit": "MB", "t": "16:39:19"}
+{"event": "done Vivaldi", "load": [18.06396484375, 20.0078125, 19.77490234375], "t": "16:39:19"}
+{"event": "start Tor Browser", "version": "16.0.3", "load": [12.0029296875, 10.6806640625, 10.8642578125], "t": "20:34:52"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "memory", "run": 1, "value": 1353.0, "unit": "MB", "processes": 19, "footprint_failed": 0, "launcher_pid_alive": true, "note": "routes through Tor, network timing not comparable", "t": "20:35:55"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 1, "value": 22.73, "unit": "percent of one core", "note": "routes through Tor, network timing not comparable", "t": "20:36:28"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "memory", "run": 2, "value": 838.0, "unit": "MB", "processes": 18, "footprint_failed": 0, "launcher_pid_alive": true, "note": "routes through Tor, network timing not comparable", "t": "20:37:33"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 2, "value": 22.3, "unit": "percent of one core", "note": "routes through Tor, network timing not comparable", "t": "20:38:06"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "memory", "run": 3, "value": 2319.0, "unit": "MB", "processes": 25, "footprint_failed": 0, "launcher_pid_alive": true, "note": "routes through Tor, network timing not comparable", "t": "20:39:13"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "idle_cpu", "run": 3, "value": 34.04, "unit": "percent of one core", "note": "routes through Tor, network timing not comparable", "t": "20:39:48"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "launch_time", "run": 1, "value": 1416.8, "unit": "ms", "note": "routes through Tor, network timing not comparable", "t": "20:39:53"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "launch_time", "run": 2, "value": 1345.2, "unit": "ms", "note": "routes through Tor, network timing not comparable", "t": "20:39:57"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "launch_time", "run": 3, "value": 1240.4, "unit": "ms", "note": "routes through Tor, network timing not comparable", "t": "20:40:02"}
+{"browser": "Tor Browser", "version": "16.0.3", "metric": "app_size_on_disk", "run": 1, "value": 518.8, "unit": "MB", "t": "20:40:05"}
+{"event": "done Tor Browser", "load": [14.21630859375, 15.8076171875, 13.78466796875], "t": "20:40:05"}
+{"event": "start DuckDuckGo", "version": "1.218.0", "load": [16.85693359375, 13.76220703125, 13.7021484375], "t": "20:55:09"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "memory", "run": 1, "value": 2156.0, "unit": "MB", "processes": 16, "footprint_failed": 0, "note": "app plus WebKit helpers started after launch", "t": "20:56:10"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "idle_cpu", "run": 1, "value": 9.68, "unit": "percent of one core", "note": "app plus WebKit helpers started after launch", "t": "20:56:40"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "memory", "run": 2, "value": 463.0, "unit": "MB", "processes": 13, "footprint_failed": 0, "note": "app plus WebKit helpers started after launch", "t": "20:57:45"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "idle_cpu", "run": 2, "value": 14.32, "unit": "percent of one core", "note": "app plus WebKit helpers started after launch", "t": "20:58:15"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "memory", "run": 3, "value": 1050.0, "unit": "MB", "processes": 16, "footprint_failed": 0, "note": "app plus WebKit helpers started after launch", "t": "20:59:20"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "idle_cpu", "run": 3, "value": 0.3, "unit": "percent of one core", "note": "app plus WebKit helpers started after launch", "t": "20:59:50"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "launch_time", "run": 1, "value": 3317.0, "unit": "ms", "note": "", "t": "20:59:58"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "launch_time", "run": 2, "value": 3238.6, "unit": "ms", "note": "", "t": "21:00:05"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "launch_time", "run": 3, "value": 3274.2, "unit": "ms", "note": "", "t": "21:00:13"}
+{"browser": "DuckDuckGo", "version": "1.218.0", "metric": "app_size_on_disk", "run": 1, "value": 369.7, "unit": "MB", "t": "21:00:17"}
+{"event": "done DuckDuckGo", "load": [12.123046875, 14.689453125, 14.361328125], "t": "21:00:17"}

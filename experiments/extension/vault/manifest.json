@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "fis Test Vault",
+  "version": "1.0",
+  "description": "Host test: a tiny password filler with a popup, storage and an in-page button.",
+  "permissions": ["storage", "tabs", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "action": { "default_title": "fis Test Vault", "default_popup": "popup.html" },
+  "options_ui": { "page": "options.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["http://127.0.0.1/*"], "js": ["fill.js"], "run_at": "document_idle" }]
+}

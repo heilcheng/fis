@@ -1,0 +1,78 @@
+{
+  "transcript": "churn.txt",
+  "markers": {
+    "window_ready_ms": 664,
+    "launchservices_to_visible_signal_ms": 873,
+    "complete": 1
+  },
+  "selection_samples": 40,
+  "p95_selection_us": 5112,
+  "samples": [
+    {
+      "stage": "ten_live",
+      "member_count": 16,
+      "measured_mib": 367.79,
+      "complete_footprint_mib": 367.79,
+      "missing_pids": [],
+      "cpu_one_core_pct": 2.64902,
+      "energy_impact_per_s": 3.06183
+    },
+    {
+      "stage": "one_live",
+      "member_count": 8,
+      "measured_mib": 128.97,
+      "complete_footprint_mib": 128.97,
+      "missing_pids": [],
+      "cpu_one_core_pct": 2.0732299999999997,
+      "energy_impact_per_s": 2.2193
+    },
+    {
+      "stage": "cycle_15",
+      "member_count": 8,
+      "measured_mib": 127.65,
+      "complete_footprint_mib": 127.65,
+      "missing_pids": [],
+      "cpu_one_core_pct": 2.7725400000000002,
+      "energy_impact_per_s": 4.11315
+    },
+    {
+      "stage": "cycle_41",
+      "member_count": 14,
+      "measured_mib": 299.56,
+      "complete_footprint_mib": 299.56,
+      "missing_pids": [],
+      "cpu_one_core_pct": 1.7582799999999998,
+      "energy_impact_per_s": 2.22583
+    },
+    {
+      "stage": "cycle_67",
+      "member_count": 8,
+      "measured_mib": 124.01,
+      "complete_footprint_mib": 124.01,
+      "missing_pids": [],
+      "cpu_one_core_pct": 1.78019,
+      "energy_impact_per_s": 1.99756
+    },
+    {
+      "stage": "cycle_93",
+      "member_count": 16,
+      "measured_mib": 356.03,
+      "complete_footprint_mib": 356.03,
+      "missing_pids": [],
+      "cpu_one_core_pct": 1.41516,
+      "energy_impact_per_s": 1.73976
+    },
+    {
+      "stage": "cycle_119",
+      "member_count": 11,
+      "measured_mib": 153.85,
+      "complete_footprint_mib": null,
+      "missing_pids": [
+        85277,
+        85264
+      ],
+      "cpu_one_core_pct": 3.0703,
+      "energy_impact_per_s": 4.09928
+    }
+  ]
+}

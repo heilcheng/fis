@@ -1,0 +1,32 @@
+{
+  "transcript": "final-native.txt",
+  "markers": {
+    "window_ready_ms": 631,
+    "launchservices_to_visible_signal_ms": 1751,
+    "complete": 1
+  },
+  "selection_samples": 40,
+  "p95_selection_us": 4959,
+  "samples": [
+    {
+      "stage": "ten_live",
+      "member_count": 16,
+      "measured_mib": 369.51,
+      "complete_footprint_mib": 369.51,
+      "missing_pids": [],
+      "cpu_one_core_pct": 1.32223,
+      "energy_impact_per_s": 1.57472
+    },
+    {
+      "stage": "one_live",
+      "member_count": 15,
+      "measured_mib": 306.78,
+      "complete_footprint_mib": null,
+      "missing_pids": [
+        83994
+      ],
+      "cpu_one_core_pct": 3.15265,
+      "energy_impact_per_s": 5.38605
+    }
+  ]
+}

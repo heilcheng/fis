@@ -1,0 +1,1 @@
+Safari	web content 840 MB in 9 new processes	other new helpers 0 MB	new total 840 MB	CPU 0.1%	(Safari app itself, all windows: 119 MB)

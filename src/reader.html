@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<style>
+:root { color-scheme: light; }
+body { --bg:#fbf7ee; --fg:#2a2723; --muted:#8a8174; --rule:rgba(60,45,20,.16); --code:rgba(60,45,20,.07); --edge:rgba(255,255,255,.7); --shade:rgba(40,30,10,.18); }
+body[data-theme="sepia"] { --bg:#f2e5c7; --fg:#40321f; --muted:#8a7554; --rule:rgba(70,45,10,.2); --code:rgba(70,45,10,.08); --edge:rgba(255,250,235,.7); --shade:rgba(60,40,10,.22); }
+body[data-theme="night"] { --bg:#131416; --fg:#cfcdc6; --muted:#7f7d77; --rule:rgba(255,255,255,.14); --code:rgba(255,255,255,.07); --edge:rgba(255,255,255,.2); --shade:rgba(0,0,0,.5); color-scheme: dark; }
+body { --yellow:rgba(255,206,40,.42); --green:rgba(60,200,100,.34); --blue:rgba(40,140,255,.32); --pink:rgba(255,70,120,.3); --fs:19px; --w:36em; }
+body[data-theme="night"] { --yellow:rgba(255,206,40,.36); --green:rgba(60,200,100,.3); --blue:rgba(60,150,255,.34); --pink:rgba(255,80,130,.32); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: none; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: "New York","Iowan Old Style",Charter,Georgia,serif; font-size: var(--fs); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+main { max-width: var(--w); margin: 0 auto; padding: 84px 28px 180px; }
+header { margin-bottom: 2.2em; }
+h1#title { font-size: 1.95em; line-height: 1.18; margin: 0 0 .5em; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
+.meta { font: 500 .66em/1.5 -apple-system, "SF Pro Text", system-ui, sans-serif; color: var(--muted); letter-spacing: .02em; }
+.meta span + span::before { content: "\00b7"; margin: 0 .55em; }
+#body p { margin: 0 0 1.05em; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
+#body h2, #body h3, #body h4 { line-height: 1.25; margin: 1.9em 0 .6em; text-wrap: balance; }
+#body h2 { font-size: 1.45em; } #body h3 { font-size: 1.2em; } #body h4 { font-size: 1em; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-family: -apple-system, system-ui, sans-serif; font-size: .8em; }
+#body ul, #body ol { margin: 0 0 1.05em; padding-left: 1.4em; }
+#body li { margin: .3em 0; }
+#body blockquote { margin: 1.3em 0; padding: .1em 0 .1em 1.1em; border-left: 3px solid var(--rule); color: color-mix(in srgb, var(--fg) 82%, var(--bg)); font-style: italic; }
+#body pre { margin: 1.2em 0; padding: .8em 1em; background: var(--code); border-radius: 10px; overflow-x: auto; font: .8em/1.5 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre; }
+#body code { font: .86em ui-monospace, "SF Mono", Menlo, monospace; background: var(--code); padding: .08em .3em; border-radius: 4px; }
+#body .cap { font: .72em/1.5 -apple-system, system-ui, sans-serif; color: var(--muted); margin: -.3em 0 1.4em; }
+#body table { border-collapse: collapse; margin: 1.2em 0; font-size: .85em; line-height: 1.45; display: block; overflow-x: auto; }
+#body td, #body th { border-bottom: 1px solid var(--rule); padding: .35em .8em .35em 0; text-align: left; vertical-align: top; }
+mark.hl { color: inherit; border-radius: 3px; padding: .06em 0; cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+mark.yellow { background: var(--yellow); } mark.green { background: var(--green); } mark.blue { background: var(--blue); } mark.pink { background: var(--pink); }
+mark.hl.noted { border-bottom: 2px solid color-mix(in srgb, var(--fg) 55%, transparent); }
+mark.hl.flash { outline: 2px solid color-mix(in srgb, var(--fg) 60%, transparent); outline-offset: 1px; }
+/* Floating pieces share one glass look: translucent, blurred, rounded, a thin bright rim. */
+.glass { background: color-mix(in srgb, var(--bg) 58%, transparent); -webkit-backdrop-filter: blur(24px) saturate(1.7); backdrop-filter: blur(24px) saturate(1.7); border: 1px solid var(--edge); border-radius: 16px; box-shadow: 0 10px 30px var(--shade), inset 0 1px 0 var(--edge); font: 500 13px/1.3 -apple-system, "SF Pro Text", system-ui, sans-serif; color: var(--fg); }
+button { font: inherit; color: inherit; background: transparent; border: 0; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+button:hover { background: color-mix(in srgb, var(--fg) 10%, transparent); }
+button:focus-visible { outline: 2px solid color-mix(in srgb, var(--fg) 50%, transparent); }
+#bar { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); display: flex; align-items: center; gap: 2px; padding: 5px 7px; transition: opacity .25s, transform .25s; z-index: 5; white-space: nowrap; }
+#bar.away { opacity: 0; transform: translate(-50%, 14px); pointer-events: none; }
+#bar .sep { width: 1px; height: 18px; background: var(--rule); margin: 0 5px; }
+#bar .theme { width: 20px; height: 20px; padding: 0; border-radius: 50%; border: 1.5px solid var(--rule); margin: 0 3px; }
+#bar .theme.on { border-color: var(--fg); }
+#bar .theme[data-t="0"] { background: #fbf7ee; } #bar .theme[data-t="1"] { background: #f2e5c7; } #bar .theme[data-t="2"] { background: #131416; }
+#bar button.on { background: color-mix(in srgb, var(--fg) 14%, transparent); }
+#sel, #ed { position: fixed; display: none; z-index: 8; padding: 6px; }
+#sel { gap: 2px; align-items: center; }
+.dot { width: 22px; height: 22px; padding: 0; border-radius: 50%; border: 1.5px solid var(--rule); margin: 0 3px; }
+.dot.yellow { background: #f6cf3e; } .dot.green { background: #4cc46f; } .dot.blue { background: #3f8cf5; } .dot.pink { background: #f2578a; }
+.dot.on { border-color: var(--fg); box-shadow: 0 0 0 1.5px var(--bg); }
+#ed { width: 260px; padding: 10px; flex-direction: column; gap: 8px; }
+#ed .row { display: flex; align-items: center; justify-content: space-between; }
+#ed textarea { width: 100%; min-height: 84px; resize: vertical; background: color-mix(in srgb, var(--bg) 70%, transparent); color: inherit; border: 1px solid var(--rule); border-radius: 9px; padding: 7px 9px; font: 13px/1.45 -apple-system, system-ui, sans-serif; outline: none; }
+#ed textarea:focus { border-color: color-mix(in srgb, var(--fg) 45%, transparent); }
+#ed .danger { color: #e0524a; }
+#nb { position: fixed; top: 16px; right: 16px; bottom: 76px; width: 310px; display: none; flex-direction: column; z-index: 6; overflow: hidden; }
+#nb header { display: flex; align-items: center; justify-content: space-between; margin: 0; padding: 10px 10px 8px 14px; border-bottom: 1px solid var(--rule); font-weight: 600; }
+#nb ol { list-style: none; margin: 0; padding: 6px; overflow-y: auto; flex: 1; }
+#nb li { padding: 8px 10px; border-radius: 10px; cursor: pointer; border-left: 4px solid transparent; margin: 2px 0; }
+#nb li:hover { background: color-mix(in srgb, var(--fg) 8%, transparent); }
+#nb li.yellow { border-color: #f6cf3e; } #nb li.green { border-color: #4cc46f; } #nb li.blue { border-color: #3f8cf5; } #nb li.pink { border-color: #f2578a; }
+#nb .q { font: italic 13px/1.45 "New York", Georgia, serif; }
+#nb .n { margin-top: 5px; font-size: 12.5px; color: color-mix(in srgb, var(--fg) 85%, var(--bg)); white-space: pre-wrap; word-break: break-word; }
+#nb .lost { margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+#nb .empty { padding: 18px 14px; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+/* The page listing every highlight. */
+body[data-mode="all"] main { padding-top: 56px; }
+body[data-mode="all"] h2 { font-size: 1em; margin: 2em 0 .6em; }
+body[data-mode="all"] h2 button { font: 600 .8em -apple-system, system-ui, sans-serif; color: var(--muted); padding: 2px 6px; margin-left: -6px; word-break: break-all; text-align: left; }
+body[data-mode="all"] .item { border-left: 4px solid; padding: .1em 0 .1em .9em; margin: 0 0 1em; }
+body[data-mode="all"] .item.yellow { border-color: #f6cf3e; } body[data-mode="all"] .item.green { border-color: #4cc46f; } body[data-mode="all"] .item.blue { border-color: #3f8cf5; } body[data-mode="all"] .item.pink { border-color: #f2578a; }
+body[data-mode="all"] .item .q { font-style: italic; margin: 0 0 .3em; }
+body[data-mode="all"] .item .n { font: 14px/1.5 -apple-system, system-ui, sans-serif; white-space: pre-wrap; margin: 0; }
+#copyall { margin-top: 1em; }
+@media (max-width: 640px) { main { padding: 56px 20px 160px; } #nb { left: 12px; right: 12px; width: auto; } }
+</style>
+</head>
+<body data-mode="{{mode}}" data-theme="{{theme}}" data-size="{{size}}" data-width="{{width}}" data-url="{{url}}" style="--fs:{{fs}}px;--w:{{w}}em">
+<main>
+{{content}}
+</main>
+{{chrome}}
+<script type="application/json" id="hl">{{highlights}}</script>
+</body>
+</html>

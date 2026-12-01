@@ -1,0 +1,402 @@
+{
+ "metrics": [
+  {
+   "key": "memory",
+   "title": "Memory",
+   "sub": "Eight busy sites open, a minute after loading. Lower is better.",
+   "unit": "MB",
+   "digits": 0,
+   "rows": [
+    {
+     "browser": "Safari",
+     "version": "26.4",
+     "median": 974.5,
+     "min": 476.0,
+     "max": 1179.2
+    },
+    {
+     "browser": "Chrome",
+     "version": "158.0.8127.88",
+     "median": 2073.8,
+     "min": 207.1,
+     "max": 2767.9
+    },
+    {
+     "browser": "Brave",
+     "version": "148.1.90.124",
+     "median": 1787.5,
+     "min": 967.0,
+     "max": 2453.0
+    },
+    {
+     "browser": "Edge",
+     "version": "148.0.3967.96",
+     "median": 1475.5,
+     "min": 255.4,
+     "max": 1626.0
+    },
+    {
+     "browser": "DuckDuckGo",
+     "version": "1.218.0",
+     "median": 1050.0,
+     "min": 463.0,
+     "max": 2156.0,
+     "runs": 3
+    },
+    {
+     "browser": "Firefox",
+     "version": "161.0",
+     "median": 1531.0,
+     "min": 964.0,
+     "max": 1574.0,
+     "runs": 3
+    },
+    {
+     "browser": "LibreWolf",
+     "version": "161.0",
+     "median": 1269.0,
+     "min": 1029.0,
+     "max": 1583.0,
+     "runs": 3
+    },
+    {
+     "browser": "Mullvad Browser",
+     "version": "16.0.3",
+     "median": 2476.0,
+     "min": 2145.0,
+     "max": 2935.0,
+     "runs": 3
+    },
+    {
+     "browser": "Opera",
+     "version": "141.0",
+     "median": 3242.0,
+     "min": 3015.0,
+     "max": 3284.0,
+     "runs": 5
+    },
+    {
+     "browser": "Tor Browser",
+     "version": "16.0.3",
+     "median": 1353.0,
+     "min": 838.0,
+     "max": 2319.0,
+     "runs": 3
+    },
+    {
+     "browser": "Vivaldi",
+     "version": "8.3.4191.47",
+     "median": 1751.0,
+     "min": 1682.0,
+     "max": 3452.0,
+     "runs": 6
+    },
+    {
+     "browser": "fis",
+     "version": "0.1.0",
+     "median": 599.0,
+     "min": 592.0,
+     "max": 610.0,
+     "runs": 3
+    }
+   ]
+  },
+  {
+   "key": "cpu",
+   "title": "Idle CPU",
+   "sub": "The same sites, left alone for 30 seconds. Percent of one core.",
+   "unit": "%",
+   "digits": 1,
+   "rows": [
+    {
+     "browser": "Safari",
+     "version": "26.4",
+     "median": 24.2,
+     "min": 23.9,
+     "max": 24.5
+    },
+    {
+     "browser": "Chrome",
+     "version": "158.0.8127.88",
+     "median": 26.8,
+     "min": 6.8,
+     "max": 45.2
+    },
+    {
+     "browser": "Brave",
+     "version": "148.1.90.124",
+     "median": 18.6,
+     "min": 14.9,
+     "max": 28.9
+    },
+    {
+     "browser": "Edge",
+     "version": "148.0.3967.96",
+     "median": 8.7,
+     "min": 0.9,
+     "max": 31.0
+    },
+    {
+     "browser": "DuckDuckGo",
+     "version": "1.218.0",
+     "median": 9.7,
+     "min": 0.3,
+     "max": 14.3,
+     "runs": 3
+    },
+    {
+     "browser": "Firefox",
+     "version": "161.0",
+     "median": 35.4,
+     "min": 12.8,
+     "max": 57.5,
+     "runs": 3
+    },
+    {
+     "browser": "LibreWolf",
+     "version": "161.0",
+     "median": 50.1,
+     "min": 20.1,
+     "max": 68.6,
+     "runs": 3
+    },
+    {
+     "browser": "Mullvad Browser",
+     "version": "16.0.3",
+     "median": 14.9,
+     "min": 9.4,
+     "max": 71.4,
+     "runs": 3
+    },
+    {
+     "browser": "Opera",
+     "version": "141.0",
+     "median": 26.6,
+     "min": 23.6,
+     "max": 40.7,
+     "runs": 5
+    },
+    {
+     "browser": "Tor Browser",
+     "version": "16.0.3",
+     "median": 22.7,
+     "min": 22.3,
+     "max": 34.0,
+     "runs": 3
+    },
+    {
+     "browser": "Vivaldi",
+     "version": "8.3.4191.47",
+     "median": 12.1,
+     "min": 8.9,
+     "max": 21.2,
+     "runs": 6
+    },
+    {
+     "browser": "fis",
+     "version": "0.1.0",
+     "median": 2.9,
+     "min": 2.9,
+     "max": 3.1,
+     "runs": 3
+    }
+   ]
+  },
+  {
+   "key": "size",
+   "title": "App size",
+   "sub": "The app bundle on disk.",
+   "unit": "MB",
+   "digits": 1,
+   "rows": [
+    {
+     "browser": "fis",
+     "version": "0.1.0",
+     "median": 4.7,
+     "min": 4.7,
+     "max": 4.7
+    },
+    {
+     "browser": "Safari",
+     "version": "26.4",
+     "median": 36.1,
+     "min": 36.1,
+     "max": 36.1
+    },
+    {
+     "browser": "Chrome",
+     "version": "158.0.8127.88",
+     "median": 2220.9,
+     "min": 2220.9,
+     "max": 2220.9
+    },
+    {
+     "browser": "Brave",
+     "version": "148.1.90.124",
+     "median": 418.0,
+     "min": 418.0,
+     "max": 418.0
+    },
+    {
+     "browser": "Edge",
+     "version": "148.0.3967.96",
+     "median": 885.0,
+     "min": 885.0,
+     "max": 885.0
+    },
+    {
+     "browser": "DuckDuckGo",
+     "version": "1.218.0",
+     "median": 369.7,
+     "min": 369.7,
+     "max": 369.7,
+     "runs": 1
+    },
+    {
+     "browser": "Firefox",
+     "version": "161.0",
+     "median": 527.9,
+     "min": 527.9,
+     "max": 527.9,
+     "runs": 1
+    },
+    {
+     "browser": "LibreWolf",
+     "version": "161.0",
+     "median": 449.5,
+     "min": 449.5,
+     "max": 449.5,
+     "runs": 1
+    },
+    {
+     "browser": "Mullvad Browser",
+     "version": "16.0.3",
+     "median": 427.8,
+     "min": 427.8,
+     "max": 427.8,
+     "runs": 1
+    },
+    {
+     "browser": "Opera",
+     "version": "141.0",
+     "median": 327.6,
+     "min": 327.6,
+     "max": 327.6,
+     "runs": 2
+    },
+    {
+     "browser": "Tor Browser",
+     "version": "16.0.3",
+     "median": 518.8,
+     "min": 518.8,
+     "max": 518.8,
+     "runs": 1
+    },
+    {
+     "browser": "Vivaldi",
+     "version": "8.3.4191.47",
+     "median": 713.8,
+     "min": 713.8,
+     "max": 713.8,
+     "runs": 2
+    }
+   ]
+  },
+  {
+   "key": "launch",
+   "title": "Launch",
+   "sub": "From launch to the first window on screen.",
+   "unit": "ms",
+   "digits": 0,
+   "rows": [
+    {
+     "browser": "Chrome",
+     "version": "158.0.8127.88",
+     "median": 1264.5,
+     "min": 945.0,
+     "max": 1424.2
+    },
+    {
+     "browser": "Brave",
+     "version": "148.1.90.124",
+     "median": 919.8,
+     "min": 857.6,
+     "max": 981.1
+    },
+    {
+     "browser": "Edge",
+     "version": "148.0.3967.96",
+     "median": 1004.4,
+     "min": 947.2,
+     "max": 1111.3
+    },
+    {
+     "browser": "DuckDuckGo",
+     "version": "1.218.0",
+     "median": 3274.2,
+     "min": 3238.6,
+     "max": 3317.0,
+     "runs": 3
+    },
+    {
+     "browser": "Firefox",
+     "version": "161.0",
+     "median": 1248.1,
+     "min": 1200.3,
+     "max": 1256.6,
+     "runs": 3
+    },
+    {
+     "browser": "LibreWolf",
+     "version": "161.0",
+     "median": 1366.5,
+     "min": 1319.5,
+     "max": 1482.3,
+     "runs": 3
+    },
+    {
+     "browser": "Mullvad Browser",
+     "version": "16.0.3",
+     "median": 1701.0,
+     "min": 1674.2,
+     "max": 1726.3,
+     "runs": 3
+    },
+    {
+     "browser": "Opera",
+     "version": "141.0",
+     "median": 1108.1,
+     "min": 1007.6,
+     "max": 1204.5,
+     "runs": 6
+    },
+    {
+     "browser": "Tor Browser",
+     "version": "16.0.3",
+     "median": 1345.2,
+     "min": 1240.4,
+     "max": 1416.8,
+     "runs": 3
+    },
+    {
+     "browser": "Vivaldi",
+     "version": "8.3.4191.47",
+     "median": 695.9,
+     "min": 645.7,
+     "max": 750.5,
+     "runs": 6
+    },
+    {
+     "browser": "fis",
+     "version": "0.1.0",
+     "median": 484.4,
+     "min": 475.3,
+     "max": 495.0,
+     "runs": 3
+    }
+   ],
+   "missing": "Safari stays open as part of macOS, so its cold launch cannot be timed."
+  }
+ ],
+ "note": "Same eight busy sites in every browser, each from a fresh profile with no extensions; medians of three runs, and the thin line is the range. fis keeps two background tabs awake, lets the rest sleep, and holds video until you press play. <a href=\"https://github.com/heilcheng/fis/blob/main/docs/research/browser-benchmarks.md\">Method and raw numbers</a>."
+}

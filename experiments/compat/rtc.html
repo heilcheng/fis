@@ -1,0 +1,36 @@
+<title>Connecting</title><script>
+(async () => {
+  const report = data => fetch("/capabilities", {method:"POST", body:JSON.stringify(data)});
+  await report({secureContext:isSecureContext,passkeyInterface:typeof PublicKeyCredential==="function",encryptedMediaInterface:typeof navigator.requestMediaKeySystemAccess==="function",rtcInterface:typeof RTCPeerConnection==="function"});
+  const a = new RTCPeerConnection({iceServers: []});
+  const b = new RTCPeerConnection({iceServers: []});
+  // Gather candidates before exchanging SDP to avoid a signaling server.
+  async function gather(peer, description) {
+    await peer.setLocalDescription(description);
+    if (peer.iceGatheringState !== "complete") {
+      await new Promise(resolve => peer.addEventListener("icegatheringstatechange", () => {
+        if (peer.iceGatheringState === "complete") resolve();
+      }));
+    }
+    await report({iceState:peer.iceGatheringState,candidates:(peer.localDescription.sdp.match(/^a=candidate:/gm)||[]).length});
+    return peer.localDescription;
+  }
+  const channel = a.createDataChannel("loopback");
+  b.ondatachannel = event => {
+    event.channel.onmessage = message => event.channel.send(message.data);
+  };
+  channel.onopen = () => channel.send("native-webkit");
+  channel.onmessage = async event => {
+    if (event.data !== "native-webkit") return;
+    await fetch("/capabilities", {method:"POST", body: JSON.stringify({
+      rtcEcho:true, secureContext:isSecureContext,
+      passkeyInterface:typeof PublicKeyCredential === "function",
+      encryptedMediaInterface:typeof navigator.requestMediaKeySystemAccess === "function"
+    })});
+    document.title = "rtc-echo";
+    a.close(); b.close();
+  };
+  await b.setRemoteDescription(await gather(a, await a.createOffer()));
+  await a.setRemoteDescription(await gather(b, await b.createAnswer()));
+})().catch(error => document.title = error.name);
+</script>

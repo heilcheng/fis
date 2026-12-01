@@ -1,0 +1,2 @@
+127.0.0.1 - - [30/Nov/2026 20:59:54] "GET /Browser%20Lab.zip HTTP/1.1" 200 -
+Signed app archive delivered over loopback and verified. Altered archive rejected.

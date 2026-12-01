@@ -1,0 +1,337 @@
+{
+  "features": [
+    {
+      "key": "vertical_tabs",
+      "label": "Vertical tabs in a sidebar"
+    },
+    {
+      "key": "split_view",
+      "label": "Built-in split view"
+    },
+    {
+      "key": "profiles",
+      "label": "Profiles or spaces (separate cookies)"
+    },
+    {
+      "key": "reader",
+      "label": "Reader mode with highlights and notes"
+    },
+    {
+      "key": "pdf",
+      "label": "PDF annotation saved into file"
+    },
+    {
+      "key": "native_ui",
+      "label": "Native macOS UI"
+    },
+    {
+      "key": "no_account",
+      "label": "No account needed for core features"
+    },
+    {
+      "key": "blocker",
+      "label": "Content blocker on by default"
+    },
+    {
+      "key": "app_size",
+      "label": "App size on disk"
+    }
+  ],
+  "browsers": [
+    {
+      "name": "fis",
+      "engine": "WebKit (system)",
+      "toolkit": "AppKit via Rust objc2",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "yes",
+        "reader": "yes",
+        "pdf": "yes",
+        "native_ui": "yes",
+        "no_account": "yes",
+        "blocker": "yes",
+        "app_size": "yes"
+      },
+      "notes": {
+        "reader": "Highlights, notes and Obsidian export",
+        "pdf": "PDFKit, saves into the file",
+        "blocker": "EasyList, EasyPrivacy, Peter Lowe, about 136k rules",
+        "app_size": "4.7 MB"
+      }
+    },
+    {
+      "name": "Safari 26",
+      "engine": "WebKit",
+      "toolkit": "Native Apple (AppKit); toolkit not stated in sources fetched",
+      "cells": {
+        "vertical_tabs": "partial",
+        "split_view": "unconfirmed",
+        "profiles": "yes",
+        "reader": "partial",
+        "pdf": "unconfirmed",
+        "native_ui": "yes",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "vertical_tabs": "Not in Safari 26. Vertical tabs arrive in Safari 27.3 (developer beta from 3 Nov 2026).",
+        "profiles": "Apple guide lists Create profiles.",
+        "split_view": "No split view topic in Apple's Safari guide; not confirmed either way.",
+        "reader": "A third-party vendor says Reader has no highlighting; no Apple source.",
+        "native_ui": "First-party Apple app; no toolkit document fetched."
+      }
+    },
+    {
+      "name": "Chrome",
+      "engine": "Blink",
+      "toolkit": "Chromium Views (cross-platform); not confirmed from a fetched source",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "unconfirmed",
+        "reader": "partial",
+        "pdf": "partial",
+        "native_ui": "unconfirmed",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "vertical_tabs": "Optional, via right-click; rolled out April 2026.",
+        "split_view": "Added February 2026.",
+        "reader": "Reading mode exists; sources do not mention highlights.",
+        "pdf": "Highlight, signature and notes added Feb 2026; whether saved into the file is not stated."
+      }
+    },
+    {
+      "name": "Arc",
+      "engine": "Blink",
+      "toolkit": "Chromium based; Arc's Mac shell not confirmed",
+      "cells": {
+        "vertical_tabs": "unconfirmed",
+        "split_view": "yes",
+        "profiles": "yes",
+        "reader": "unconfirmed",
+        "pdf": "unconfirmed",
+        "native_ui": "unconfirmed",
+        "no_account": "no",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "split_view": "Up to four tabs per window.",
+        "profiles": "Spaces can carry separate profiles.",
+        "no_account": "Sources agree an account was needed; they disagree on how strictly. Official help page not retrieved.",
+        "status": "Development halted May 2025; wind-down announced 23 Oct 2026, desktop apps stop 22 Dec 2026."
+      }
+    },
+    {
+      "name": "Zen",
+      "engine": "Gecko (Firefox based)",
+      "toolkit": "Firefox UI layer (XUL/HTML), cross-platform",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "yes",
+        "reader": "unconfirmed",
+        "pdf": "unconfirmed",
+        "native_ui": "no",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "profiles": "Reviewers say each space keeps its own cookies and session; official docs page not retrieved.",
+        "app_size": "Neowin lists 73.6 to 89 MB downloads but not the platform; treated as unconfirmed."
+      }
+    },
+    {
+      "name": "Brave",
+      "engine": "Blink",
+      "toolkit": "Chromium Views (cross-platform); not confirmed from a fetched source",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "unconfirmed",
+        "reader": "unconfirmed",
+        "pdf": "unconfirmed",
+        "native_ui": "unconfirmed",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "vertical_tabs": "Optional, disabled by default (1.52).",
+        "split_view": "Right-click a tab, New split view; a Nov 2026 report says the option is missing when vertical tabs are on.",
+        "pdf": "Only Leo AI over PDFs found, no annotation."
+      }
+    },
+    {
+      "name": "Firefox",
+      "engine": "Gecko",
+      "toolkit": "XUL/HTML UI, cross-platform; not confirmed from a fetched source",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "unconfirmed",
+        "reader": "unconfirmed",
+        "pdf": "unconfirmed",
+        "native_ui": "no",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "vertical_tabs": "Optional, since Firefox 136.",
+        "split_view": "Stable from Firefox 149 (24 March 2026)."
+      }
+    },
+    {
+      "name": "Edge",
+      "engine": "Blink",
+      "toolkit": "Chromium Views (cross-platform); not confirmed from a fetched source",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "unconfirmed",
+        "reader": "partial",
+        "pdf": "partial",
+        "native_ui": "unconfirmed",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "reader": "Immersive Reader declutters and adjusts text; highlights not stated.",
+        "pdf": "Microsoft says highlight and markup tools exist; saving into file not stated; Mac availability not stated."
+      }
+    },
+    {
+      "name": "Vivaldi",
+      "engine": "Blink",
+      "toolkit": "Chromium based custom UI; not confirmed from a fetched source",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "yes",
+        "profiles": "unconfirmed",
+        "reader": "partial",
+        "pdf": "unconfirmed",
+        "native_ui": "unconfirmed",
+        "no_account": "unconfirmed",
+        "blocker": "unconfirmed",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "vertical_tabs": "Per Fast Company (older article), tabs can sit in a sidebar.",
+        "split_view": "Tab tiling, per Vivaldi help.",
+        "reader": "Reader View exists; notes are a separate feature, not tied to the reader."
+      }
+    },
+    {
+      "name": "Orion",
+      "engine": "WebKit",
+      "toolkit": "Kagi says 100% native on macOS using Apple frameworks",
+      "cells": {
+        "vertical_tabs": "yes",
+        "split_view": "unconfirmed",
+        "profiles": "partial",
+        "reader": "partial",
+        "pdf": "unconfirmed",
+        "native_ui": "yes",
+        "no_account": "yes",
+        "blocker": "yes",
+        "app_size": "unconfirmed"
+      },
+      "notes": {
+        "profiles": "Named windows sync; profiles not described.",
+        "reader": "One-click reader; highlights not mentioned.",
+        "no_account": "Kagi says iCloud sync needs no external logins.",
+        "split_view": "Not mentioned in Kagi docs."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "browser": "Arc",
+      "url": "https://alternativeto.net/news/2026/10/the-browser-company-confirms-arc-browser-sunset-directs-users-to-ai-powered-successor-dia/"
+    },
+    {
+      "browser": "Arc",
+      "url": "https://www.theregister.com/2025/09/04/atlassian_browser_company/"
+    },
+    {
+      "browser": "Arc",
+      "url": "https://techcrunch.com/2023/10/27/startup-browser-maker-arc-now-lets-you-share-spaces-folders-and-split-views-with-non-arc-users/"
+    },
+    {
+      "browser": "Safari 26",
+      "url": "https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/"
+    },
+    {
+      "browser": "Safari 26",
+      "url": "https://support.apple.com/guide/safari/welcome/mac"
+    },
+    {
+      "browser": "Safari 26",
+      "url": "https://web-highlights.com/tutorials/browser/safari/reader-mode"
+    },
+    {
+      "browser": "Chrome",
+      "url": "https://www.macrumors.com/2026/02/19/chrome-split-view-pdf-annotations/"
+    },
+    {
+      "browser": "Chrome",
+      "url": "https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/"
+    },
+    {
+      "browser": "Firefox",
+      "url": "https://www.mozilla.org/firefox/136.0/releasenotes"
+    },
+    {
+      "browser": "Firefox",
+      "url": "https://blog.mozilla.org/firefox/split-view/"
+    },
+    {
+      "browser": "Zen",
+      "url": "https://www.omgubuntu.co.uk/2025/08/zen-browser-is-what-mozilla-firefox-should-be"
+    },
+    {
+      "browser": "Zen",
+      "url": "https://www.neowin.net/software/zen-browser-1193b/"
+    },
+    {
+      "browser": "Brave",
+      "url": "https://brave.com/blog/vertical-tabs/"
+    },
+    {
+      "browser": "Brave",
+      "url": "https://piunikaweb.com/2026/11/10/brave-browser-introduces-more-convenient-way-to-open-split-view/"
+    },
+    {
+      "browser": "Edge",
+      "url": "https://www.microsoft.com/edge/features/vertical-tabs"
+    },
+    {
+      "browser": "Edge",
+      "url": "https://www.microsoft.com/edge/business/productivity"
+    },
+    {
+      "browser": "Vivaldi",
+      "url": "https://help.vivaldi.com/desktop/tabs/tab-tiling/"
+    },
+    {
+      "browser": "Vivaldi",
+      "url": "https://www.fastcompany.com/90684502/best-productivity-browser-vivaldi-chrome"
+    },
+    {
+      "browser": "Orion",
+      "url": "https://help.kagi.com/orion/faq/faq.html"
+    },
+    {
+      "browser": "Orion",
+      "url": "https://blog.kagi.com/orion-features"
+    }
+  ]
+}
