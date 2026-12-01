@@ -1,0 +1,25 @@
+[package]
+name = "fis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-app-kit = "0.3"
+objc2-web-kit = "0.3"
+objc2-quartz-core = "0.3"
+objc2-core-graphics = "0.3"
+objc2-core-foundation = "0.3"
+objc2-pdf-kit = "0.3"
+dispatch2 = "0.3"
+block2 = "0.6"
+rusqlite = "0.43"
+security-framework = "3"
+adblock = { version = "0.12", default-features = false, features = ["content-blocking"] }
+serde_json = "1"
+plist = "1.10.5"
+
+[features]
+# Measurement modes and FIS_* debug switches. Not for a build you give to anyone.
+lab = []

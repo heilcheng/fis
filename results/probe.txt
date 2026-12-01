@@ -1,0 +1,7 @@
+write,/login,signed-in,655
+write,/account,signed-in,213
+write,/account,guest,215
+read,/account,signed-in,587
+read,/account,guest,194
+allowed control requests 5
+blocked fixture requests reaching server 0

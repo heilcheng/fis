@@ -1,0 +1,6 @@
+DRM and streaming check, 1 December 2026, experiments/shell/drm.html served on 127.0.0.1.
+fis was run with `fis --scan` in Balanced (1) and Private (2) with Lockdown Mode off; Safari 26 opened the same page.
+
+fis Balanced: com.apple.fps=yes com.apple.fps.1_0=yes com.apple.fps.3_0=yes com.widevine.alpha=no com.microsoft.playready=no org.w3.clearkey=yes legacyFairPlay=yes MSE=yes ManagedMSE=yes HLS=yes HEVC=yes pip=yes
+fis Private:  com.apple.fps=yes com.apple.fps.1_0=yes com.apple.fps.3_0=yes com.widevine.alpha=no com.microsoft.playready=no org.w3.clearkey=yes legacyFairPlay=yes MSE=yes ManagedMSE=yes HLS=yes HEVC=yes pip=yes
+Safari:       com.apple.fps=yes com.apple.fps.1_0=yes com.apple.fps.3_0=yes com.widevine.alpha=no com.microsoft.playready=no org.w3.clearkey=yes legacyFairPlay=yes MSE=yes ManagedMSE=yes HLS=yes HEVC=yes pip=yes

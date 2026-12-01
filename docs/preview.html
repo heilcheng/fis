@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fis · Browser research</title>
+<style>
+:root{color-scheme:dark;background:#14282e;color:#e3edeb;font:16px/1.55 -apple-system,BlinkMacSystemFont,sans-serif}
+*{box-sizing:border-box}body{max-width:60rem;margin:auto;padding:clamp(2rem,6vw,5rem)}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #466065;padding-bottom:1rem;color:#afcbcb}
+main{max-width:40rem}h1{font:normal clamp(3rem,7.5vw,5.2rem)/1.02 Georgia,serif;letter-spacing:-.055em;margin:2.3rem 0 1rem}
+p{max-width:36rem;color:#c9dad8}figure{margin:2rem 0}figcaption{font-weight:600;margin-bottom:1rem}
+.row{display:grid;grid-template-columns:6rem 1fr 5.2rem;align-items:center;gap:1rem;margin:.65rem 0}
+.track{height:12px;background:#223b42}.bar{height:100%;background:#80b7b9}.sleep{background:#d5ba7c;width:35.07%}
+strong{text-align:right;font-size:.9rem}footer{margin-top:2rem;border-top:1px solid #466065;padding-top:1rem;color:#b6c7c6;font-size:.85rem}
+</style>
+<header><b>fis</b><span>Browser research</span></header>
+<main><h1>What happens when tabs sleep?</h1>
+<p>We restored a collection of 100 tabs, loaded ten local pages, then released nine web views. We measured the browser alongside its WebKit helpers.</p>
+<figure><figcaption>Physical memory in one test run</figcaption>
+<div class="row"><span>10 live tabs</span><div class="track"><div class="bar"></div></div><strong>367.79 MiB</strong></div>
+<div class="row"><span>1 live tab</span><div class="track"><div class="bar sleep"></div></div><strong>128.97 MiB</strong></div></figure>
+<p>In a separate test, an established login survived 100 relaunches. The second profile stayed signed out every time.</p>
+<footer>Apple M1 Max · 64 GiB · macOS 26.4<br>Local test workload. Memory reclamation varied across runs.</footer></main></html>

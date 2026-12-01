@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>shell-fixture</title>
+<body style="font:15px -apple-system;margin:32px;max-width:520px">
+<h1>fis shell fixture</h1>
+<form onsubmit="return false"><input name="user" placeholder="user"> <input name="pass" type="password" placeholder="password"></form>
+<p><button id="alert" onclick="alert('hello from the page');document.title='alert-done'">Alert</button>
+<button id="confirm" onclick="document.title='confirm-'+confirm('proceed?')">Confirm</button></p>
+<p><input id="file" type="file" onchange="document.title='file-'+this.files.length"></p>
+<p><a id="download" href="sample.bin" download>Download sample.bin</a> · <a id="tracked" href="/landed.html?utm_source=test&id=7&fbclid=abc">Tracked link</a> · <a id="blank" href="/landed.html?id=9" target="_blank">New-window link</a> · <a id="pop" href="#" onclick="window.open('/landed.html?id=10');return false">Script popup</a></p>
+<form id="pay" onsubmit="return false" style="margin:16px 0;padding:12px;border:1px solid #ccc">
+<b>Checkout fixture</b><br>
+<input id="ccname" autocomplete="cc-name" placeholder="Name on card">
+<input id="ccnum" autocomplete="cc-number" placeholder="Card number">
+<input id="ccexp" name="expiry" placeholder="MM/YY" size="6">
+<select id="ccmonth" autocomplete="cc-exp-month"><option></option><option>01</option><option>04</option><option>12</option></select>
+<select id="ccyear" autocomplete="cc-exp-year"><option></option><option>2028</option><option>2029</option></select>
+<input id="cvc" autocomplete="cc-csc" placeholder="CVC" size="4"><br>
+<input id="email" type="email" name="email" placeholder="Email"> <input id="city" name="city" placeholder="City"> <input id="zip" name="zip" placeholder="Postcode">
+<button type="button" onclick="document.title='form:'+['ccname','ccnum','ccexp','ccmonth','ccyear','cvc','email','city','zip'].map(i=>document.getElementById(i).value).join('|')">Report</button>
+</form>
+<p>Needle: the quick brown opalescent fox.</p>
+</body>

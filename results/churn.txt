@@ -1,0 +1,61 @@
+app_pid,84257
+window_ready_ms,664
+launchservices_to_visible_signal_ms,873
+restored_rows,100
+live_after_restore,1
+native_overlay_and_focus,pass
+warm_selection_us,5474
+warm_selection_us,4471
+warm_selection_us,4125
+warm_selection_us,5102
+warm_selection_us,4606
+warm_selection_us,5032
+warm_selection_us,4775
+warm_selection_us,5112
+warm_selection_us,4769
+warm_selection_us,5110
+warm_selection_us,4321
+warm_selection_us,5092
+warm_selection_us,4729
+warm_selection_us,4681
+warm_selection_us,4409
+warm_selection_us,4194
+warm_selection_us,4506
+warm_selection_us,4414
+warm_selection_us,4979
+warm_selection_us,4976
+warm_selection_us,4823
+warm_selection_us,4045
+warm_selection_us,4060
+warm_selection_us,3976
+warm_selection_us,4020
+warm_selection_us,4355
+warm_selection_us,3979
+warm_selection_us,5059
+warm_selection_us,4786
+warm_selection_us,4925
+warm_selection_us,3945
+warm_selection_us,4430
+warm_selection_us,4788
+warm_selection_us,6082
+warm_selection_us,4233
+warm_selection_us,4026
+warm_selection_us,4897
+warm_selection_us,4389
+warm_selection_us,4891
+warm_selection_us,4214
+sample,ten_live
+{"stage": "ten_live", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 38126552}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10338880}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 7537240}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 13796072}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 30147304}, {"name": "com.apple.WebKit.WebContent", "pid": 84292, "bytes": 30376632}, {"name": "com.apple.WebKit.WebContent", "pid": 84290, "bytes": 30524088}, {"name": "com.apple.WebKit.WebContent", "pid": 84285, "bytes": 30720696}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 30950144}, {"name": "com.apple.WebKit.WebContent", "pid": 84274, "bytes": 29819600}, {"name": "com.apple.WebKit.WebContent", "pid": 84278, "bytes": 30622440}, {"name": "com.apple.WebKit.WebContent", "pid": 84279, "bytes": 30393016}, {"name": "com.apple.WebKit.WebContent", "pid": 84280, "bytes": 30491320}, {"name": "com.apple.WebKit.WebContent", "pid": 84295, "bytes": 30294736}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 2.64902, "energy_impact_per_s": 3.06183, "machine_cpu_mw": 4796.19, "machine_gpu_mw": null, "elapsed_ns": 605688875}
+sample,one_live
+{"stage": "one_live", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 37602264}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10273344}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 6931032}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12403432}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29426432}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 2.0732299999999997, "energy_impact_per_s": 2.2193, "machine_cpu_mw": 4596.6, "machine_gpu_mw": null, "elapsed_ns": 595005541}
+sample,cycle_15
+{"stage": "cycle_15", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 36422664}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 6931032}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10207808}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12321512}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29360896}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 2.7725400000000002, "energy_impact_per_s": 4.11315, "machine_cpu_mw": 4198.73, "machine_gpu_mw": null, "elapsed_ns": 618043333}
+sample,cycle_41
+{"stage": "cycle_41", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 34800672}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 7029336}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10207808}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12501736}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29295360}, {"name": "com.apple.WebKit.WebContent", "pid": 84765, "bytes": 30622416}, {"name": "com.apple.WebKit.WebContent", "pid": 84734, "bytes": 30261944}, {"name": "com.apple.WebKit.WebContent", "pid": 84757, "bytes": 30425832}, {"name": "com.apple.WebKit.WebContent", "pid": 84742, "bytes": 30016232}, {"name": "com.apple.WebKit.WebContent", "pid": 84728, "bytes": 29835984}, {"name": "com.apple.WebKit.WebContent", "pid": 84769, "bytes": 30507704}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 1.7582799999999998, "energy_impact_per_s": 2.22583, "machine_cpu_mw": 4876.09, "machine_gpu_mw": null, "elapsed_ns": 606018583}
+sample,cycle_67
+{"stage": "cycle_67", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 32867336}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 6881880}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10207808}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12272384}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29197056}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 1.78019, "energy_impact_per_s": 1.99756, "machine_cpu_mw": 4293.19, "machine_gpu_mw": null, "elapsed_ns": 612830708}
+sample,cycle_93
+{"stage": "cycle_93", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 32769032}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 7012952}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12534552}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10207808}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29213440}, {"name": "com.apple.WebKit.WebContent", "pid": 85101, "bytes": 30950096}, {"name": "com.apple.WebKit.WebContent", "pid": 85082, "bytes": 30900992}, {"name": "com.apple.WebKit.WebContent", "pid": 85066, "bytes": 30556904}, {"name": "com.apple.WebKit.WebContent", "pid": 85035, "bytes": 29868800}, {"name": "com.apple.WebKit.WebContent", "pid": 85047, "bytes": 29934240}, {"name": "com.apple.WebKit.WebContent", "pid": 85039, "bytes": 30032640}, {"name": "com.apple.WebKit.WebContent", "pid": 85059, "bytes": 30032592}, {"name": "com.apple.WebKit.WebContent", "pid": 85091, "bytes": 30704336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 1.41516, "energy_impact_per_s": 1.73976, "machine_cpu_mw": 4335.65, "machine_gpu_mw": null, "elapsed_ns": 596911708}
+sample,cycle_119
+{"stage": "cycle_119", "coalition": 465573, "coalition_name": "org.browserlab.phasezero", "members": [{"name": "browser-lab", "pid": 84257, "bytes": 33555464}, {"name": "com.apple.WebKit.Networking", "pid": 84264, "bytes": 6947416}, {"name": "com.apple.WebKit.GPU", "pid": 84263, "bytes": 12419840}, {"name": "com.apple.SafariPlatformSupport.Helper", "pid": 84269, "bytes": 10207808}, {"name": "com.apple.WebKit.WebContent", "pid": 84265, "bytes": 27083496}, {"name": "com.apple.WebKit.WebContent", "pid": 84297, "bytes": 29197056}, {"name": "com.apple.WebKit.WebContent", "pid": 85277, "bytes": null}, {"name": "com.apple.WebKit.WebContent", "pid": 85264, "bytes": null}, {"name": "com.apple.WebKit.WebContent", "pid": 85254, "bytes": 30393088}, {"name": "com.apple.audio.SandboxHelper", "pid": 84272, "bytes": 5751336}, {"name": "com.apple.audio.SandboxHelper", "pid": 84267, "bytes": 5767744}], "cpu_one_core_pct": 3.0703, "energy_impact_per_s": 4.09928, "machine_cpu_mw": 3957.63, "machine_gpu_mw": null, "elapsed_ns": 599601666}
+complete,1

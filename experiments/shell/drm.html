@@ -1,0 +1,37 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>checking</title>
+<body style="font:15px ui-monospace,monospace;padding:30px">
+<pre id="out"></pre>
+<script>
+// What a streaming site checks before it plays protected video: which DRM systems the
+// browser offers, Media Source Extensions, and the codecs. The answers go into the title.
+(async () => {
+  const out = [];
+  const config = [{
+    initDataTypes: ["cenc", "sinf", "skd"],
+    videoCapabilities: [{ contentType: 'video/mp4; codecs="avc1.42E01E"' }],
+    audioCapabilities: [{ contentType: 'audio/mp4; codecs="mp4a.40.2"' }],
+  }];
+  for (const system of ["com.apple.fps", "com.apple.fps.1_0", "com.apple.fps.3_0", "com.widevine.alpha", "com.microsoft.playready", "org.w3.clearkey"]) {
+    let answer;
+    try {
+      const access = await navigator.requestMediaKeySystemAccess(system, config);
+      await access.createMediaKeys();
+      answer = "yes";
+    } catch (e) {
+      answer = "no";
+    }
+    out.push(system + "=" + answer);
+  }
+  out.push("legacyFairPlay=" + (window.WebKitMediaKeys && WebKitMediaKeys.isTypeSupported("com.apple.fps.1_0", "video/mp4") ? "yes" : "no"));
+  out.push("MSE=" + (window.MediaSource ? "yes" : "no"));
+  out.push("ManagedMSE=" + (window.ManagedMediaSource ? "yes" : "no"));
+  const v = document.createElement("video");
+  out.push("HLS=" + (v.canPlayType("application/vnd.apple.mpegurl") ? "yes" : "no"));
+  out.push("HEVC=" + (window.MediaSource && MediaSource.isTypeSupported('video/mp4; codecs="hvc1.1.6.L93.B0"') ? "yes" : "no"));
+  out.push("pip=" + (document.pictureInPictureEnabled ? "yes" : "no"));
+  document.title = out.join(" ");
+  document.getElementById("out").textContent = out.join("\n");
+})();
+</script>

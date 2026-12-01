@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>measuring</title>
+<body style="font:16px ui-monospace,monospace;padding:40px">
+<pre id="out"></pre>
+<script>
+// Shows the hashes a fingerprinting script would compute here.
+const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(16).padStart(8, "0"); };
+(async () => {
+  const c = document.createElement("canvas"); c.width = 240; c.height = 60;
+  const x = c.getContext("2d");
+  x.fillStyle = "#f60"; x.fillRect(10, 10, 100, 30);
+  x.font = "18px Arial"; x.fillStyle = "#069"; x.fillText("fis fingerprint, 123", 4, 40);
+  const canvas = hash(c.toDataURL());
+  const pixels = hash(Array.from(x.getImageData(0, 0, 240, 60).data).join(","));
+  let audio = "none";
+  try {
+    const a = new OfflineAudioContext(1, 5000, 44100), o = a.createOscillator(), d = a.createDynamicsCompressor();
+    o.type = "triangle"; o.frequency.value = 10000; o.connect(d); d.connect(a.destination); o.start(0);
+    const b = await a.startRendering();
+    audio = hash(Array.from(b.getChannelData(0).slice(4500)).join(","));
+  } catch (e) { audio = "error"; }
+  let webgl = "none";
+  try { const g = document.createElement("canvas"); const gl = g.getContext("webgl"); if (gl) { gl.clearColor(0.2, 0.4, 0.6, 1); gl.clear(gl.COLOR_BUFFER_BIT); webgl = hash(g.toDataURL()); } } catch (e) { webgl = "error"; }
+  const plugins = navigator.plugins.length ? hash(Array.from(navigator.plugins).map((p) => p.name + p.filename).join()) : "none";
+  const zone = `${new Date().getTimezoneOffset()}/${Intl.DateTimeFormat().resolvedOptions().timeZone}/${new Date(2026, 0, 1, 12).getTime() === Date.UTC(2026, 0, 1, 12)}`;
+  const line = `canvas ${canvas} webgl ${webgl} plugins ${plugins} zone ${zone} screen ${screen.width}x${screen.height}`
+    + ` pixels ${pixels} audio ${audio} cores ${navigator.hardwareConcurrency} native ${/native code/.test(HTMLCanvasElement.prototype.toDataURL.toString())}`;
+  const unused = `canvas ${canvas} pixels ${pixels} audio ${audio} cores ${navigator.hardwareConcurrency} native ${/native code/.test(HTMLCanvasElement.prototype.toDataURL.toString())}`;
+  document.title = line; document.getElementById("out").textContent = location.host + "\n" + line.replace(/ (\w+) /g, "\n$1 ");
+})();
+</script>

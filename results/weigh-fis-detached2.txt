@@ -1,0 +1,2 @@
+Relaxed	shell 142 MB	web content 2673 MB in 18 processes	other helpers 133 MB	total 2948 MB	CPU 8.8%
+Balanced	shell 100 MB	web content 2255 MB in 18 processes	other helpers 111 MB	total 2466 MB	CPU 16.1%

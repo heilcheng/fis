@@ -1,0 +1,32 @@
+[
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "/fis-tracker\\.gif"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^[^:]+:(//)?([^/]+\\.)?doubleclick\\.net"
+    }
+  },
+  {
+    "action": {
+      "type": "ignore-previous-rules"
+    },
+    "trigger": {
+      "url-filter": ".*",
+      "resource-type": [
+        "document"
+      ],
+      "load-type": [
+        "first-party"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2 @@
+Relaxed, no extensions	shell 58 MB	web content 1912 MB in 13 processes	other helpers 253 MB	total 2223 MB	CPU 1.5%
+Balanced, no extensions	shell 56 MB	web content 1510 MB in 14 processes	other helpers 412 MB	total 1978 MB	CPU 0.1%

@@ -1,0 +1,15 @@
+[package]
+name = "gpui-composition-probe"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+gpui = "0.2"
+objc2 = "0.6"
+objc2-app-kit = {version="0.3", default-features=false, features=["NSView","NSResponder","std"]}
+objc2-web-kit = {version="0.3", default-features=false, features=["WKWebView","WKWebViewConfiguration","WKNavigation","objc2-app-kit","objc2-core-foundation","std"]}
+raw-window-handle = "0.6"
+objc2-foundation = "0.3"
+[profile.dev]
+debug=0

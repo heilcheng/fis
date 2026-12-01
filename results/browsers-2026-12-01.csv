@@ -1,0 +1,107 @@
+browser,version,metric,run,value,unit
+fis,0.1.0,memory_footprint_total,1,565.8,MB
+fis,0.1.0,process_count,1,7,processes
+fis,0.1.0,idle_cpu,1,0.27,percent of one core
+Safari,26.4,memory_new_helpers_only_pass1,1,1003.8,MB
+Safari,26.4,idle_cpu_new_helpers_only_pass1,1,0.33,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,1,2210.0,MB
+Google Chrome,158.0.8127.88,process_count,1,59,processes
+Google Chrome,158.0.8127.88,idle_cpu,1,33.99,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,1,2317.0,MB
+Brave Browser,148.1.90.124,process_count,1,43,processes
+Brave Browser,148.1.90.124,idle_cpu,1,20.9,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,1,255.4,MB
+Microsoft Edge,148.0.3967.96,process_count,1,6,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,1,0.9,percent of one core
+fis,0.1.0,memory_footprint_total,2,565.9,MB
+fis,0.1.0,process_count,2,7,processes
+fis,0.1.0,idle_cpu,2,0.33,percent of one core
+Safari,26.4,memory_new_helpers_only_pass1,2,7.5,MB
+Safari,26.4,idle_cpu_new_helpers_only_pass1,2,0.0,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,2,1937.6,MB
+Google Chrome,158.0.8127.88,process_count,2,55,processes
+Google Chrome,158.0.8127.88,idle_cpu,2,45.18,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,2,1258.0,MB
+Brave Browser,148.1.90.124,process_count,2,19,processes
+Brave Browser,148.1.90.124,idle_cpu,2,28.94,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,2,1558.0,MB
+Microsoft Edge,148.0.3967.96,process_count,2,25,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,2,30.96,percent of one core
+fis,0.1.0,memory_footprint_total,3,578.3,MB
+fis,0.1.0,process_count,3,7,processes
+fis,0.1.0,idle_cpu,3,0.26,percent of one core
+Safari,26.4,memory_new_helpers_only_pass1,3,7.5,MB
+Safari,26.4,idle_cpu_new_helpers_only_pass1,3,0.0,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,3,207.1,MB
+Google Chrome,158.0.8127.88,process_count,3,8,processes
+Google Chrome,158.0.8127.88,idle_cpu,3,6.81,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,3,1245.0,MB
+Brave Browser,148.1.90.124,process_count,3,17,processes
+Brave Browser,148.1.90.124,idle_cpu,3,14.95,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,3,1593.0,MB
+Microsoft Edge,148.0.3967.96,process_count,3,31,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,3,5.98,percent of one core
+fis,0.1.0,launch_time,1,1557.4,ms
+Safari,26.4,new_window_time_warm,1,2633.8,ms
+Google Chrome,158.0.8127.88,launch_time,1,1424.2,ms
+Brave Browser,148.1.90.124,launch_time,1,857.6,ms
+Microsoft Edge,148.0.3967.96,launch_time,1,1004.4,ms
+fis,0.1.0,launch_time,2,721.6,ms
+Safari,26.4,new_window_time_warm,2,410.3,ms
+Google Chrome,158.0.8127.88,launch_time,2,945.0,ms
+Brave Browser,148.1.90.124,launch_time,2,919.8,ms
+Microsoft Edge,148.0.3967.96,launch_time,2,1111.3,ms
+fis,0.1.0,launch_time,3,731.5,ms
+Safari,26.4,new_window_time_warm,3,404.2,ms
+Google Chrome,158.0.8127.88,launch_time,3,1264.5,ms
+Brave Browser,148.1.90.124,launch_time,3,981.1,ms
+Microsoft Edge,148.0.3967.96,launch_time,3,947.2,ms
+Safari,26.4,memory_footprint_total,1,974.5,MB
+Safari,26.4,process_count,1,18,processes
+Safari,26.4,idle_cpu,1,23.85,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,4,1249.6,MB
+Google Chrome,158.0.8127.88,process_count,4,33,processes
+Google Chrome,158.0.8127.88,idle_cpu,4,15.25,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,4,967.0,MB
+Brave Browser,148.1.90.124,process_count,4,14,processes
+Brave Browser,148.1.90.124,idle_cpu,4,20.99,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,4,926.0,MB
+Microsoft Edge,148.0.3967.96,process_count,4,17,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,4,29.17,percent of one core
+Safari,26.4,memory_footprint_total,2,1179.2,MB
+Safari,26.4,process_count,2,17,processes
+Safari,26.4,idle_cpu,2,24.18,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,5,2767.9,MB
+Google Chrome,158.0.8127.88,process_count,5,68,processes
+Google Chrome,158.0.8127.88,idle_cpu,5,25.39,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,5,2453.0,MB
+Brave Browser,148.1.90.124,process_count,5,45,processes
+Brave Browser,148.1.90.124,idle_cpu,5,15.02,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,5,1626.0,MB
+Microsoft Edge,148.0.3967.96,process_count,5,30,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,5,7.18,percent of one core
+Safari,26.4,memory_footprint_total,3,476.0,MB
+Safari,26.4,process_count,3,18,processes
+Safari,26.4,idle_cpu,3,24.48,percent of one core
+Google Chrome,158.0.8127.88,memory_footprint_total,6,2233.6,MB
+Google Chrome,158.0.8127.88,process_count,6,59,processes
+Google Chrome,158.0.8127.88,idle_cpu,6,28.3,percent of one core
+Brave Browser,148.1.90.124,memory_footprint_total,6,2393.0,MB
+Brave Browser,148.1.90.124,process_count,6,43,processes
+Brave Browser,148.1.90.124,idle_cpu,6,16.22,percent of one core
+Microsoft Edge,148.0.3967.96,memory_footprint_total,6,1393.0,MB
+Microsoft Edge,148.0.3967.96,process_count,6,23,processes
+Microsoft Edge,148.0.3967.96,idle_cpu,6,10.24,percent of one core
+Safari,26.4,idle_cpu_baseline_no_bench_window,1,0.33,percent of one core
+Safari,26.4,idle_cpu_baseline_no_bench_window,2,0.13,percent of one core
+Safari,26.4,idle_cpu_baseline_no_bench_window,3,0.2,percent of one core
+fis,0.1.0,app_size_on_disk,1,4.7,MB
+Safari,26.4,app_size_on_disk,1,36.1,MB
+Google Chrome,158.0.8127.88,app_size_on_disk,1,2220.9,MB
+Brave Browser,148.1.90.124,app_size_on_disk,1,418.0,MB
+Microsoft Edge,148.0.3967.96,app_size_on_disk,1,885.0,MB
+Firefox,,all_metrics,1,,"not installed, not measured"
+Arc,,all_metrics,1,,"not installed, not measured"
+Opera,,all_metrics,1,,"not installed, not measured"
+Vivaldi,,all_metrics,1,,"not installed, not measured"
+Zen,,all_metrics,1,,"not installed, not measured"

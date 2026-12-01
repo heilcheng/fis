@@ -1,0 +1,43 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>What this site can read</title>
+<style>
+  body { margin: 0; padding: 36px 32px; font: 15px/1.5 -apple-system, system-ui, sans-serif; color: #111; background: #fff; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  p { margin: 0 0 22px; color: #666; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; }
+  td { padding: 9px 0; border-top: 1px solid #eee; vertical-align: top; }
+  td:first-child { color: #666; width: 42%; }
+  td:last-child { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
+<h1 id="site"></h1>
+<p>What a fingerprinting script reads on this site.</p>
+<table id="out"></table>
+<script>
+// The same measurements a fingerprinting script makes, hashed the same way.
+const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(16).padStart(8, "0"); };
+(async () => {
+  document.getElementById("site").textContent = location.host;
+  const c = document.createElement("canvas"); c.width = 240; c.height = 60;
+  const x = c.getContext("2d");
+  x.fillStyle = "#f60"; x.fillRect(10, 10, 100, 30);
+  x.font = "18px Arial"; x.fillStyle = "#069"; x.fillText("fis fingerprint, 123", 4, 40);
+  const canvas = hash(c.toDataURL());
+  let audio = "none";
+  try {
+    const a = new OfflineAudioContext(1, 5000, 44100), o = a.createOscillator(), d = a.createDynamicsCompressor();
+    o.type = "triangle"; o.frequency.value = 10000; o.connect(d); d.connect(a.destination); o.start(0);
+    const b = await a.startRendering();
+    audio = hash(Array.from(b.getChannelData(0).slice(4500)).join(","));
+  } catch (e) { audio = "error"; }
+  let webgl = "none";
+  try { const g = document.createElement("canvas"); const gl = g.getContext("webgl", { preserveDrawingBuffer: true }); if (gl) { gl.clearColor(0.2, 0.4, 0.6, 1); gl.clear(gl.COLOR_BUFFER_BIT); const px = new Uint8Array(4 * 64); gl.readPixels(0, 0, 8, 8, gl.RGBA, gl.UNSIGNED_BYTE, px); webgl = hash(Array.from(px).join(",")); } } catch (e) { webgl = "error"; }
+  const plugins = navigator.plugins.length ? hash(Array.from(navigator.plugins).map((p) => p.name + p.filename).join()) : "none";
+  const rows = [
+    ["Canvas", canvas], ["WebGL", webgl], ["Audio", audio], ["Plugins", plugins],
+    ["Processors", navigator.hardwareConcurrency], ["Time zone", Intl.DateTimeFormat().resolvedOptions().timeZone],
+    ["Language", navigator.language], ["Screen", `${screen.width} × ${screen.height}`],
+  ];
+  document.getElementById("out").innerHTML = rows.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("");
+})();
+</script>
